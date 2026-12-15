@@ -1,0 +1,3 @@
+defaults:
+  run:
+    working-directory: learning-github-actions-5977410-main/ch3_developing_a_cicd_workflow/03_02_linting_unit_tests
